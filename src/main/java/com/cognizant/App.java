@@ -1,7 +1,16 @@
 package com.cognizant;
 
+import com.cognizant.javaapp302.operation.PowerOfNumber;
+
 public class App {
     public static void main(String[] args) {
     	
+    	PowerOfNumber power = new PowerOfNumber();
+
+        System.out.println(power.definePowerOfNumber());
+        System.out.println("2^5 = " + power.calculatePower(2, 5));  
+        System.out.println("10^0 = " + power.calculatePower(10, 0)); 
+        System.out.println("-10^2 = " + power.calculatePower(-10, 2)); 
     }
-}
+    	
+    }
