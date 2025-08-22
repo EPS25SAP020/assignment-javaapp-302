@@ -1,0 +1,80 @@
+Create a java application for the below-mentioned task by following the below-mentioned guidelines.
+
+Task:
+Perform an operation to calculate the power of a particular number.
+
+Guidelines:
+1. Clone the application named assignment-javaapp-302 from the main branch of the following remote repository: https://github.com/EPS25SAP020/assignment-javaapp-302.git
+2. Define a package named com.cognizant.javaapp302.operation in the above-mentioned application.
+3. Define a class named PowerOfNumber in the above-mentioned package.
+4. Define a method named definePowerOfNumber and return the definition of Power of a number as a text.
+5. Define a method named calculatePower in the above-mentioned class for performing the task.
+6. The above-mentioned method:
+	a) must be accessible to any class from any package.
+	b) must contain two parameters of number type with a range from 0 to 2,147,483,647.
+	c) The first parameter must represent the number whose power need to be calculated.
+	d) The second parameter must represent the exponent.
+	e) must perform the task and return the result as a number with a range from 0 to 2,147,483,647.
+	f) must return -1 if a negative value is passed to the parameter.
+	g) must return -2 if 0 value is passed to the parameter.
+	h) must perform the task without using any pre-defined class from java library.
+	
+Important Note:
+1. Do not modify the pom file.
+2. You can add global variables and methods as per your need other than specified in the guidelines.
+3. Use the maven provided program class named App to execute your code and check its functionality.
+4. Once finished with checking the functionality, run unit tests on your code to verify if you have completed the task as per the requirement and guidelines or not.
+5. You can use print statements for your reference while writing the code but do remember to remove them before submitting the code.
+6. The code related to the task and implementation of guidelines are considered for evaluation and not the code in App class.
+7. Once finished with the task, push the code back to the remote repository from where you have cloned the application.
+8. Do remember to push your code to the branch with your name and not the main branch.
+
+Sample Input 1:
+2 and 1
+Expected Output 1:
+2
+
+Sample Input 2:
+2 and 2
+Expected Output 2:
+4
+
+Sample Input 3:
+2 and 5
+Expected Output 3:
+32
+
+Sample Input 4:
+2 and 10
+Expected Output 4:
+1024
+
+Sample Input 5:
+-10 and 2
+Expected Output 5:
+-1
+
+Sample Input 6:
+10 and -2
+Expected Output 6:
+-1
+
+Sample Input 7:
+-10 and -2
+Expected Output 7:
+-1
+
+Sample Input 8:
+10 and 0
+Expected Output 8:
+-2
+
+Sample Input 9:
+0 and 2
+Expected Output 9:
+-2
+
+Sample Input 10:
+0 and 0
+Expected Output 10:
+-2
